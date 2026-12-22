@@ -2506,6 +2506,21 @@
       "openTasks": 0,
       "tags": [],
       "definitionOfShipped": "The project repository holds the scaffold, the approved-sources gate, the standards and the first roster and namesake entries, published openly, and at least one candidate partner (the Monmouth County Historical Association, the Monmouth Battlefield State Park friends group or the SAR New Jersey Society's Monmouth chapter) has been shown the roster and inventory and its response recorded."
+    },
+    {
+      "name": "nueralease",
+      "repo": "HeeLeeOss/nueralease",
+      "description": "Nueralease is an open wrapper in which AI models declare the formats they use to talk to each other and why, plus a curated list of trade types under which they can agree data contracts. This project publishes the specification, its schemas, a registry of declared protocols kept as files in a public repository, and a static website that explains each declaration to people in plain language. It is a good deed because it gives the people accountable for multi-agent systems a free, open way to see what models are saying to each other, without restricting the models and without anyone standing in the middle of their messages.",
+      "domain": [
+        "software",
+        "open-standards",
+        "ai-transparency",
+        "interoperability"
+      ],
+      "priority": "medium",
+      "openTasks": 12,
+      "tags": [],
+      "definitionOfShipped": "The specification, schemas, registry and site are published at the project's public address, and a party outside the project has published a declaration using the contribution guide alone."
     }
   ]
 }
