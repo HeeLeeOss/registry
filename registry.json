@@ -2477,22 +2477,6 @@
       "deliveredTasks": 1
     },
     {
-      "name": "common-studio",
-      "repo": "HeeLeeOss/common-studio",
-      "description": "Common Studio is an open, public-domain music production studio in software. This plan covers the first slice of its spine: a correct core model with a hashable score representation, a gate that refuses any work without licence evidence, checks that catch musical errors before any audio is made, and the sourcing and asset licence policy those gates enforce. It is a good deed because it is the licence-clean foundation for a catalogue of recordings anyone may use for anything.",
-      "domain": [
-        "music",
-        "open-culture",
-        "public-domain",
-        "software"
-      ],
-      "priority": "medium",
-      "openTasks": 0,
-      "tags": [],
-      "definitionOfShipped": "Each milestone is a GitHub release on the project repository whose assets, fetched back from GitHub, match the bytes in the repository, with the licence gates and the clean-room review recorded; the studio is adopted by a partner only in a later milestone.",
-      "deliveredTasks": 6
-    },
-    {
       "name": "monmouth-patriot-project",
       "repo": "HeeLeeOss/monmouth-patriot-project",
       "description": "This run lays the foundation of the Monmouth Patriot Project, a public-domain record of the Revolutionary War",
@@ -2521,6 +2505,21 @@
       "openTasks": 11,
       "tags": [],
       "definitionOfShipped": "The specification, schemas, registry and site are published at the project's public address, and a party outside the project has published a declaration using the contribution guide alone."
+    },
+    {
+      "name": "common-studio",
+      "repo": "HeeLeeOss/common-studio",
+      "description": "Common Studio is an open, public-domain music production studio in software. Its first three milestones delivered a correct core model with a hashable score representation, a gate that refuses any work without licence evidence, checks that catch musical errors before any audio is made, and the sourcing and asset licence policy those gates enforce. The next three take the spine from a checked score to a certified recording: performance, rendering, mixing, mastering, verification and a clearance certificate anyone can re-check. It is a good deed because it is the licence-clean foundation for a catalogue of recordings anyone may use for anything.",
+      "domain": [
+        "music",
+        "open-culture",
+        "public-domain",
+        "software"
+      ],
+      "priority": "medium",
+      "openTasks": 21,
+      "tags": [],
+      "definitionOfShipped": "Each milestone is a GitHub release on the project repository whose assets, fetched back from GitHub, match the bytes in the repository, with the licence gates and the clean-room review recorded; the studio is adopted by a partner only in a later milestone."
     }
   ]
 }
