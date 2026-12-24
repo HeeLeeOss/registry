@@ -2502,7 +2502,7 @@
         "interoperability"
       ],
       "priority": "medium",
-      "openTasks": 9,
+      "openTasks": 8,
       "tags": [],
       "definitionOfShipped": "The specification, schemas, registry and site are published at the project's public address, and a party outside the project has published a declaration using the contribution guide alone."
     },
